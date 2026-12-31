@@ -6,7 +6,7 @@ require (
 	filippo.io/edwards25519 v1.2.0
 	github.com/dchest/siphash v1.2.3
 	github.com/go-i2p/elgamal v0.1.70001
-	github.com/go-i2p/logger v0.1.70001
+	github.com/go-i2p/logger v0.1.70002-0.20261228165033-39d2d370badd
 	github.com/samber/oops v1.23.1
 	go.step.sm/crypto v0.90.0
 	golang.org/x/crypto v0.57.0
